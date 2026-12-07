@@ -2,7 +2,7 @@
   "name": "python_vxi11",
   "package": "python-vxi11",
   "version": "1.0.0",
-  "title": "مكتبة python_vxi11 — مكتبة vxi11 للغة APL للغة APL",
+  "title": "مكتبة python_vxi11 للغة APL",
   "description": "مكتبة vxi11 للغة APL. كلمات عربية للغة APL تلف حزمة vxi11.",
   "entry": "python_vxi11_funcs.py",
   "license": "PSF-2.0",
