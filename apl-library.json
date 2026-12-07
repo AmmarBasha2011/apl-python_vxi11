@@ -1,0 +1,20 @@
+{
+  "name": "python_vxi11",
+  "package": "python-vxi11",
+  "version": "1.0.0",
+  "title": "مكتبة python_vxi11 — مكتبة vxi11 للغة APL للغة APL",
+  "description": "مكتبة vxi11 للغة APL. كلمات عربية للغة APL تلف حزمة vxi11.",
+  "entry": "python_vxi11_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-vxi11"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_vxi11"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_vxi11"
+}
